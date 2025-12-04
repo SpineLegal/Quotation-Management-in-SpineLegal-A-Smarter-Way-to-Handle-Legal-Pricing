@@ -27,6 +27,7 @@ Scope definitions to avoid misunderstandings
 This ensures clients feel informed, confident, and comfortable proceeding with your firm.
 
 3. Seamless Conversion from Quote to Case
+
 Once a quote is approved, SpineLegal automatically converts it into an active matter.
 The system:
 
@@ -37,6 +38,7 @@ Syncs the quote with the case file
 This removes double entry and streamlines your entire onboarding process.
 
 4. Monitor Quote Status & Acceptance Trends
+
 SpineLegal allows firms to track the full lifecycle of each quote:
 
 Pending
@@ -47,6 +49,7 @@ Expired
 These insights help firms improve pricing strategies, follow up effectively, and understand the performance of different practice areas.
 
 5. Customisable for Every Legal Department
+
 Every department within a law firm has different fee structures. SpineLegal supports complete customisation for:
 
 Immigration
